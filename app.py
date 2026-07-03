@@ -14,7 +14,7 @@ user_input_text = st.text_input(
 )
 
 # Advanced styling customization switches using our sidebar tools
-st.sidebar.header("🎨 Design Customization")fd  
+st.sidebar.header("🎨 Design Customization") 
 qr_color = st.sidebar.color_picker("Pick QR Code Line Color:", "#000000")
 bg_color = st.sidebar.color_picker("Pick Background Canvas Color:", "#FFFFFF")
 
